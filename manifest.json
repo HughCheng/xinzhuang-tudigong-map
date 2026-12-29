@@ -1,0 +1,18 @@
+{
+  "name": "新莊土地公廟地圖",
+  "short_name": "新莊土地公",
+  "description": "新莊區土地公廟田野尋訪地圖與個人紀錄",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8F7F4",
+  "theme_color": "#B91C1C",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
